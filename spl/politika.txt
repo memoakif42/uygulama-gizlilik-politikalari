@@ -1,0 +1,75 @@
+Spl Sınav Soruları
+Gizlilik Politikası ve Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni
+
+Güncelleme tarihi • 13 Aralık 2026
+
+Veri sorumlusu Mehmet Emin YANILMAZER’dir. Gizlilik soruları, destek ve kişisel verilerle ilgili talepler için srcsinavhazirlik@gmail.com adresine ulaşabilirsiniz. Bu metin Spl Sınav Soruları uygulamasının Android ve iOS sürümlerini kapsar.
+
+1. Hesap ve cihazdaki çalışma kayıtları
+
+Uygulamayı kullanmak için hesap açmanız veya iletişim bilgisi vermeniz gerekmez. Seçtiğiniz lisans ve dersler, soru yanıtları, deneme sonuçları, kaydedilen sorular, hedefler, çalışma serisi ve okuma ya da dinleme konumları cihazda tutulur. Bu kayıtlar sonuçları göstermek, tekrar yapmayı sağlamak ve kaldığınız yerden devam edebilmeniz için kullanılır. Uygulama çalışma geçmişini bir kullanıcı hesabına aktarmayı veya cihazlar arasında eşitlemeyi desteklemez. Türkçe sesli anlatım, cihazınıza yüklenmiş metin okuma sesini kullanır.
+
+2. İsteğe bağlı kullanım ölçümü
+
+Google Analytics for Firebase başlangıçta kapalıdır. Açık rıza verirseniz uygulamanın hangi özelliklerinin kullanıldığını anlamak ve uygulamayı geliştirmek için açılan ekranlar, lisans ve ders seçimi, deneme başlangıcı ve bitişi, soru ve doğru cevap sayısı, oturum süresi, çalışma serisi ve benzeri kullanım olayları Google’a iletilebilir. Bu kayıtlara bir uygulama kurulumu tanımlayıcısı ve uygulama veya cihazla ilgili teknik bilgiler eşlik edebilir. Uygulama her soruda işaretlediğiniz seçeneği, adınızı, e-posta adresinizi veya destek mesajlarınızı Analytics’e göndermez.
+
+İzin vermeden de çalışabilirsiniz. Ayarlar → Açık Rıza Metni → İzni geri çek yoluyla izninizi değiştirebilirsiniz. İzni geri çektiğinizde yeni Analytics ölçümleri durur. Daha önce gönderilmiş veriler için ilgili saklama kuralları ve başvuru hakları geçerlidir.
+
+3. AdMob reklamları ve tercihleri
+
+Uygulama Google AdMob üzerinden banner ve deneme bitiminde geçiş reklamları gösterebilir. Belirli denemelerde ödüllü reklam seçeneği bulunabilir. Uygulama kişiselleştirilmemiş reklam talep eder. Reklam sunumu, reklam ölçümü, teknik hata tespiti ve sahte trafiğin önlenmesi için Google ve reklam sunumunda görev alan sağlayıcılar IP adresi, IP adresinden çıkarılabilen yaklaşık konum, izin ve platforma göre kullanılan cihaz veya uygulama tanımlayıcıları, gösterim ve etkileşim bilgileri, performans ve teşhis verilerini işleyebilir. Uygulama reklam göstermek için cihazın GPS konumuna erişim istemez.
+
+Google’ın reklam tercihleri ekranı, bölgeniz ve mevcut seçimlerinize göre gösterilir. Bu seçenek sunulduğunda Ayarlar → Reklam gizliliği seçenekleri bölümünden tercihinizi değiştirebilirsiniz. Uygulamanın kullanım ölçümü ayarı Analytics için geçerlidir. Reklam tercihleri Google’ın ayrı reklam ekranından yönetilir.
+
+Ayrıntılı bilgi için Google’ın iş ortağı uygulamalarındaki veri kullanımına ilişkin açıklaması
+https://policies.google.com/technologies/partner-sites?hl=tr
+
+4. Hatırlatmalar, duyurular ve internet bağlantısı
+
+Çalışma hatırlatmalarını açarsanız seçtiğiniz saat ve çalışma durumunuz kullanılarak hatırlatmalar cihazda planlanır. Uygulama duyurularını ulaştırmak için Firebase Cloud Messaging, uygulama kurulum tanımlayıcısını ve bildirim teslim belirteçlerini işleyebilir. Apple cihazlarında bu süreçte Apple’ın anlık bildirim altyapısı da kullanılır. Hatırlatmaları Ayarlar → Günlük hedef ve bildirimler bölümünden kapatabilir, bildirim izinlerini cihaz ayarlarından yönetebilirsiniz.
+
+İnternet erişimini doğrulamak için Google’ın bağlantı kontrol adreslerine kısa istekler gönderilir. Destek seçeneklerini ve bilgilendirme metinlerini yüklemek için Firebase’e de istek gönderilebilir. Bu bağlantılarda hizmet sağlayıcı IP adresinizi ve isteğin işlenmesi için gerekli teknik bilgileri alabilir. Bağlantı kontrolünde sınav yanıtları gönderilmez.
+
+5. Destek mesajları ve soru bildirimleri
+
+Bize Ulaş formunu gönderirseniz girdiğiniz ad, e-posta adresi, mesaj ve gönderim zamanı Cloud Firestore’a iletilir. Bu verileri talebinizi incelemek, gerektiğinde cevap vermek ve sorunu takip etmek için kullanırız. Soruyu Bildir formunu gönderirseniz ders ve soru kimliği, soru ve içerik sürümü, gönderim zamanı ve yazmayı seçtiğiniz açıklama yine Cloud Firestore’a iletilir. Bu form ad ya da e-posta istemez.
+
+Doğrudan e-posta gönderirseniz gönderen adresiniz, mesaj ve eklemeyi seçtiğiniz dosyalar Gmail’deki destek posta kutusuna ulaşır. Destek başvurusu için kimlik belgesi, banka veya kart bilgisi, şifre ya da sağlık bilgisi göndermeniz gerekmez.
+
+6. Veri toplama yöntemi ve güvenlik
+
+Veriler, uygulamayı kullanırken cihazda çalışan işlevler ve hizmet bağlantıları aracılığıyla otomatik olarak veya kullandığınız destek formları ve e-posta üzerinden elektronik ortamda toplanır. Firebase bağlantıları iletim sırasında şifrelenir. Cloud Firestore, depolanan verileri de şifreler. Erişim kuralları, diğer uygulama kullanıcılarının gönderdiğiniz destek kayıtlarını okumasını engeller.
+
+7. Hukuki sebepler, alıcılar ve yurt dışına aktarım
+
+Çalışma işlevlerini, talep ettiğiniz bildirimleri ve destek hizmetini sunmak için gerekli işlemlerde, hizmet ilişkisinin kurulması veya ifasıyla doğrudan ilgili olma şartına dayanılır (6698 sayılı Kanun m. 5/2-c). İçerik hatalarının takibi, hizmetin güvenliği, bağlantının kontrolü, kötüye kullanımın önlenmesi ve reklamın sunulması için zorunlu teknik işlemlerde, temel hak ve özgürlüklerinize zarar vermemek kaydıyla veri sorumlusunun meşru menfaati esas alınır (m. 5/2-f). İsteğe bağlı kullanım ölçümü ve reklamda rıza gerektiren işlemler için açık rıza esas alınır (m. 5/1). Kanuni bir talebi yerine getirmek veya bir hakkın tesisi, kullanılması ya da korunması için gerekli veriler, ilgili hukuki yükümlülük veya hakkın korunması şartı kapsamında işlenebilir (m. 5/2-ç ve m. 5/2-e).
+
+Google, reklam sunumu ve tercihleri için AdMob ve User Messaging Platform, isteğe bağlı ölçüm için Analytics for Firebase, formları barındırmak ve işletmek için Cloud Firestore, duyuru teslimi için Firebase Cloud Messaging, e-posta iletişimi için Gmail hizmetleriyle bu işlemlere katılır. Uygulamanın Firestore veritabanı Frankfurt, Almanya bölgesindedir. Reklam sunumunda görev alan teknoloji sağlayıcıları da reklam verilerini işleyebilir. Apple, iOS duyurularının tesliminde anlık bildirim altyapısını sağlar. Yerel deneme yanıtları bu hizmetlere toplu çalışma geçmişi olarak aktarılmaz.
+
+Google Play ve App Store, uygulamanın dağıtımı, indirilmesi ve güncellenmesiyle ilgili işlemleri kendi hizmetleri kapsamında yürütür. Geliştiriciye mağaza raporları sunabilir ve kullanıcıların mağazada paylaştığı puan ve yorumları gösterebilirler. Hukuken zorunlu hâllerde yetkili makamlara gerekli bilgiler iletilebilir.
+
+Bu hizmetlerin uluslararası altyapısı nedeniyle, hizmete iletilen kişisel veriler Türkiye dışında işlenebilir. Yurt dışına aktarımlar 6698 sayılı Kanun’un 9. maddesi kapsamındadır. Bu metnin güncelleme tarihinde, kullanılan hizmetler için hesabımıza özgü aktarım güvencesinin kapsamı teyit beklemektedir. Bir hizmetin veri işleme yeri, alıcıları veya uygulanan aktarım güvencesi hakkında bilgi almak için gizlilik iletişim adresimize başvurabilirsiniz.
+
+Firebase’in güvenlik ve veri işleme konumları
+https://firebase.google.com/support/privacy
+
+8. Saklama ve silme
+
+Çalışma geçmişinizi ve uygulama tercihlerinizi Ayarlar → Tehlikeli bölge → Tüm verileri sil seçeneğiyle cihazınızdan kaldırabilirsiniz. Bu seçenek cihazdaki kayıtları sıfırlar. Daha önce ilettiğiniz destek veya soru bildirim kayıtları için ayrıca silme talebinde bulunabilirsiniz.
+
+Destek yazışmaları ve soru bildirimleri talep kapandıktan sonra takip için gerekli olduğu süre boyunca, en fazla 90 gün saklanır. Yasal bir yükümlülüğü yerine getirmek veya bir hakkı tesis etmek, kullanmak ya da korumak için daha uzun saklama gerektiğinde yalnızca ilgili kayıtlar, bu gerekçe devam ettiği sürece saklanır. Saklama süresi bittiğinde kayıtlar silinir, yok edilir veya anonim hâle getirilir.
+
+Analytics’te etkinlik düzeyindeki veriler 2 ay ve kullanıcı düzeyindeki veriler 14 ay saklanacak şekilde ayarlanmıştır. Yeni kullanıcı etkinliği ilgili kullanıcı verisinin süresini yenileyebilir. Reklam ve bildirim hizmetlerinde sağlayıcıların kendi saklama kuralları da uygulanabilir. Bildirim aboneliğini kapatmak ve Firebase kurulum tanımlayıcısını sistemden silmek ayrı işlemlerdir.
+
+Google Analytics veri saklama bilgileri
+https://support.google.com/analytics/answer/7667196?hl=tr
+
+9. Haklarınız ve başvuru
+
+KVKK’nın 11. maddesi uyarınca kişisel verilerinizin işlenip işlenmediğini öğrenebilir, işlendiğinde bilgi isteyebilir, işleme amacını ve amaca uygun kullanılıp kullanılmadığını sorabilirsiniz. Türkiye içindeki ve dışındaki alıcıları öğrenebilir, eksik veya yanlış verilerin düzeltilmesini ve koşulları oluştuğunda verilerin silinmesini veya yok edilmesini isteyebilirsiniz. İlgili işlemlerin verilerin aktarıldığı üçüncü kişilere bildirilmesini de talep edebilirsiniz. Yalnızca otomatik işleme sonucunda aleyhinize çıkan bir sonuca itiraz edebilir ve hukuka aykırı işleme nedeniyle zarara uğradıysanız giderim talep edebilirsiniz.
+
+Sorularınız ve talepleriniz için srcsinavhazirlik@gmail.com adresine ulaşabilirsiniz. Bir destek mesajını bulabilmemiz için gönderimde kullandığınız adres ve yaklaşık tarih, bir soru bildirimi için ise ders, soru ve yaklaşık tarih yardımcı olur. Usulüne uygun KVKK başvuruları en geç 30 gün içinde yanıtlanır. Kanuni şartlar gerçekleştiğinde Kişisel Verileri Koruma Kuruluna şikâyette bulunabilirsiniz. Avrupa Birliği Genel Veri Koruma Tüzüğü uygulanıyorsa, ilgili şartlarla verinin taşınmasını veya işlenmesinin kısıtlanmasını talep edebilir, işlemeye itiraz edebilir ve yetkili veri koruma makamına şikâyette bulunabilirsiniz.
+
+10. Hedef kitle ve değişiklikler
+
+Spl Sınav Soruları, sermaye piyasası mesleki lisans sınavlarına hazırlanan yetişkinlere yöneliktir. Bir çocuğun kişisel verilerini bize gönderdiğini düşünüyorsanız iletişim adresimize yazabilirsiniz. Veri kullanımında değişiklik olduğunda metin güncellenir. Ayrı bir izin gereken durumlarda ilgili özellik kapsamında tercihiniz istenir.

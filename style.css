@@ -1,0 +1,9 @@
+body { margin: 0; background: #fff; color: #172033; font: 1rem/1.65 system-ui, sans-serif; }
+main { width: min(100% - 2rem, 44rem); margin: 3rem auto 5rem; }
+h1, h2 { line-height: 1.25; }
+h1 { font-size: clamp(1.75rem, 5vw, 2.65rem); margin-bottom: .3rem; }
+h2 { font-size: 1.23rem; margin-top: 2rem; }
+.subtitle { font-size: 1.25rem; margin: 0 0 1.5rem; }
+p, a { overflow-wrap: anywhere; }
+a { color: #184bbb; text-underline-offset: .16em; }
+li { margin-block: .6rem; }

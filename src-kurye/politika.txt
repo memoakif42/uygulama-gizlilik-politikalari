@@ -1,0 +1,52 @@
+Src Kurye Sınav Soruları
+Gizlilik Politikası ve KVKK Aydınlatma Metni
+
+Güncelleme tarihi • 13 Aralık 2026
+
+Veri sorumlusu Mehmet Emin YANILMAZER’dir. Gizlilik, destek ve kişisel verilerinizle ilgili talepler için srcsinavhazirlik@gmail.com adresinden bize ulaşabilirsiniz. Bu metin Src Kurye Sınav Soruları uygulamasının Android ve iOS sürümlerini kapsar. Uygulama, motosikletli kurye adayları ve kuryeler için denemeler, trafik bilgisi ve çalışma içerikleri sunan bağımsız bir eğitim uygulamasıdır; T.C. Ulaştırma ve Altyapı Bakanlığını veya başka bir kamu kurumunu temsil etmez.
+
+1. Cihazdaki çalışma kayıtları
+
+Uygulama hesap açmadan kullanılabilir. Çalışma ve deneme geçmişi, işaretlenen cevaplar, konu ilerlemesi, hedefler ve bildirim tercihleri cihazdaki uygulama verilerinde tutulabilir. Uygulama bu kayıtları sonuçları göstermek, çalışmaya kaldığınız yerden devam etmek ve hatırlatmaları planlamak için kullanır. Cihazdaki kayıtlar uygulama verileri sıfırlandığında kaldırılabilir. Gönderilmiş destek kayıtları için aşağıdaki başvuru yolu kullanılır.
+
+2. Kullanım ölçümü ve teknik veriler
+
+Google Analytics for Firebase, uygulama kullanımını anlamak ve geliştirmek için uygulama açılışı, ekran ve özellik etkileşimleri gibi olayları ölçebilir. Uygulama seçilen sınav ve kategori, denemenin başlangıcı veya tamamlanması, süre, soru sayısı, puan ve yanlış sayısı gibi özet istatistikleri gönderebilir. Ölçüm olayları kurulum tanımlayıcısı ve uygulama veya cihazla ilgili teknik bilgilerle ilişkilendirilebilir. Uygulama destek formunda yazdığınız ad, e-posta ve mesajı veya tek tek işaretlediğiniz cevap seçeneklerini Analytics olaylarına eklemez. Firebase Remote Config ve Cloud Firestore, uygulamanın ayarlarını ve eğitim içeriğini sunmak için kullanılabilir.
+
+3. Reklam ve bildirimler
+
+Google AdMob, banner, geçiş ve ödüllü reklamlar sunabilir. Reklam sunumu, ölçümü, teknik teşhis ve sahte trafikle mücadele için Google ve reklam teknolojisi sağlayıcıları IP adresi, IP adresinden tahmin edilen yaklaşık konum, cihaz veya uygulama tanımlayıcıları ve reklam etkileşimleri gibi verileri işleyebilir. Kullanılabilecek tanımlayıcılar cihaz, işletim sistemi ve izinlere göre değişebilir. Reklam ve izleme tercihlerini cihazınızın ilgili ayarlarından yönetebilirsiniz.
+
+Çalışma hatırlatmaları cihazda planlanır. Uygulama duyurularının teslimi için Firebase Cloud Messaging kurulum tanımlayıcısını ve mesaj tesliminde kullanılan teknik belirteçleri işleyebilir. Apple cihazlarında bildirimin ulaştırılmasında Apple’ın anlık bildirim hizmeti kullanılır. Bildirimleri uygulama veya cihaz ayarlarından yönetebilirsiniz.
+
+4. İletişim ve soru bildirimi
+
+Bize Ulaş formunu gönderdiğinizde ad, e-posta, mesaj, kullanılan platform ve gönderim zamanı Google Cloud Firestore’a iletilir. Bu bilgiler talebinizi incelemek, gerektiğinde size yanıt vermek ve sorunu takip etmek için kullanılır. Hatalı Soru Bildir seçeneği, soru kimliği ve metnini, ilgili kategori ve sınav bilgisi ile gönderim zamanını Firestore’a gönderir. Doğrudan destek e-postası yazarsanız e-posta adresiniz, mesajınız ve eklemeyi seçtiğiniz dosyalar Gmail posta kutusuna ulaşır. Kimlik belgesi, kart bilgileri veya şifre göndermeniz gerekmez.
+
+5. Verilerin elde edilmesi ve işlenmesinin hukuki sebepleri
+
+Veriler uygulama işlevleri ve hizmet sağlayıcı bağlantıları yoluyla otomatik olarak, ilettiğiniz formlar ve e-postalar yoluyla elektronik ortamda toplanır. Talep ettiğiniz çalışma, bildirim ve destek işlevlerini sunmak için zorunlu işlemler hizmet ilişkisinin kurulması veya ifası kapsamında değerlendirilir (6698 sayılı Kanun m. 5/2-c). İçerik ve teknik sorunların giderilmesi, hizmet güvenliği ve kötüye kullanımın önlenmesi için gerekli işlemlerde temel hak ve özgürlüklerinize zarar vermeme koşuluyla meşru menfaat esas alınır (m. 5/2-f). Mevzuatın rıza aradığı ölçüm ve reklam işlemlerinde açık rıza işleme şartıdır (m. 5/1). Kanuni yükümlülükleri yerine getirmek veya bir hakkı tesis etmek, kullanmak ya da korumak gerektiğinde ilgili işleme şartı uygulanır (m. 5/2-ç ve m. 5/2-e).
+
+6. Alıcılar ve Türkiye dışındaki veri işlemleri
+
+Google, ölçüm için Firebase Analytics, ayar ve içerik için Firebase Remote Config ve Cloud Firestore, destek kayıtlarının saklanması için Cloud Firestore, duyuru teslimi için Firebase Cloud Messaging, reklam için AdMob ve destek e-postası için Gmail hizmetleriyle bu işlemlere katılır. Kullanılan reklamın sunumuna katılan reklam teknolojisi sağlayıcıları da ilgili teknik bilgileri işleyebilir. Apple, iOS duyurularının tesliminde anlık bildirim altyapısı sağlar. Google Play ve App Store dağıtım ve güncelleme işlemlerini kendi hizmetleri kapsamında yürütür. Hukuken zorunlu hâllerde yetkili makamlara gerekli bilgiler iletilebilir.
+
+Google ve Apple altyapıları üzerinden iletilen kişisel veriler Türkiye dışında işlenebilir. Yurt dışı aktarımları KVKK’nın 9. maddesi kapsamındadır. Bu metnin güncelleme tarihinde, kullanılan hizmetler için hesabımıza özgü aktarım güvencesinin kapsamı teyit beklemektedir. İlgili veri alıcıları, işleme yerleri ve aktarım hakkında bilgi almak için gizlilik iletişim adresine başvurabilirsiniz.
+
+7. Saklama, güvenlik ve silme
+
+Destek yazışmaları ve soru bildirimleri talebin yürütülmesi ve gerekli takibin tamamlanması için gereken süreyle saklanır. Bir yasal yükümlülük, devam eden bir uyuşmazlık veya bir hakkın korunması daha uzun saklama gerektiriyorsa ilgili kayıt bu ihtiyaç sürdüğü müddetçe tutulabilir. Saklama amacı sona erdiğinde kayıtlar silinir, yok edilir veya anonim hâle getirilir. Analitik, reklam ve bildirim hizmetlerinde kullanılan tanımlayıcıların ve hizmet kayıtlarının saklama süresi ilgili hizmet ayarlarına ve sağlayıcının saklama kurallarına bağlıdır. Firebase bağlantıları iletim sırasında şifrelenir. Gönderilmiş bir kaydın silinmesini istemek için destek adresine yazabilirsiniz. Gönderim tarihi ve iletişim formunda kullandığınız e-posta, ilgili kaydı bulmamıza yardım eder.
+
+8. Başvuru ve haklar
+
+KVKK’nın 11. maddesi kapsamında verilerinizin işlenip işlenmediğini, işleme amacını ve verilerin amacına uygun kullanılıp kullanılmadığını öğrenebilir, bilgi isteyebilir, Türkiye’deki ve yurt dışındaki alıcıları sorabilirsiniz. Eksik veya yanlış verilerin düzeltilmesini ve kanuni koşullarda silinmesini veya yok edilmesini isteyebilir, düzeltme veya silmenin ilgili alıcılara bildirilmesini talep edebilirsiniz. Yalnızca otomatik işlem sonucu aleyhinize ortaya çıkan sonuca itiraz edebilir ve hukuka aykırı işleme nedeniyle zarara uğradıysanız giderim isteyebilirsiniz.
+
+Usulüne uygun KVKK başvuruları en geç 30 gün içinde sonuçlandırılır. Yasal koşullar gerçekleştiğinde Kişisel Verileri Koruma Kuruluna şikâyet edebilirsiniz. Avrupa Birliği Genel Veri Koruma Tüzüğü uygulanıyorsa ilgili şartlarla işlemeye itiraz, kısıtlama, veri taşınabilirliği ve yetkili makama şikâyet haklarını da kullanabilirsiniz.
+
+9. Politika değişiklikleri
+
+Veri kullanımında değişiklik olduğunda bu metnin güncelleme tarihi değiştirilir. Gizlilik ve destek iletişimi srcsinavhazirlik@gmail.com adresi üzerinden yürütülür.
+
+Hizmet sağlayıcılarının açıklamaları
+https://policies.google.com/technologies/partner-sites?hl=tr
+https://firebase.google.com/support/privacy
